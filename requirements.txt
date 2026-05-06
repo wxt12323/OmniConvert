@@ -1,0 +1,33 @@
+# ============================================
+# OmniConvert Professional - Python Dependencies
+# ============================================
+
+# --- GUI Framework ---
+customtkinter>=5.2.0
+
+# --- PDF Processing ---
+PyMuPDF>=1.23.0
+pdf2docx>=0.5.8
+pdfplumber>=0.10.0
+reportlab>=4.0.0
+
+# --- Office Automation (Windows COM) ---
+comtypes>=1.4.1
+pywin32>=306
+
+# --- Image Processing ---
+Pillow>=10.0.0
+svglib>=0.19.0
+
+# --- Data Processing ---
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# --- AI / LLM Integration ---
+requests>=2.31.0
+
+# --- HTML to PDF ---
+pdfkit>=1.0.0
+
+# --- Optional: Raster to Vector (uncomment if needed) ---
+# vtracer>=0.6.0

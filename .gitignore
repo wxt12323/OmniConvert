@@ -1,0 +1,48 @@
+# ============================================
+# OmniConvert Professional - Git Ignore Rules
+# ============================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Virtual Environment ---
+venv/
+env/
+.venv/
+.env/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS Generated ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# --- Output Files ---
+OmniConvert_Workspace/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Environment Variables ---
+.env
+.env.local
+
+# --- Temporary Files ---
+*.tmp
+*.bak
+*.cache
